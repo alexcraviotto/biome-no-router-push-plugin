@@ -1,0 +1,25 @@
+{
+  "name": "biome-no-router-push",
+  "version": "1.0.0",
+  "description": "Biome GritQL plugin that flags router.push() and suggests using navigation.push() instead",
+  "files": ["no_router_push.grit"],
+  "keywords": [
+    "biome",
+    "gritql",
+    "lint",
+    "react-native",
+    "expo-router",
+    "navigation",
+    "plugin"
+  ],
+  "author": "alexcraviotto",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexcraviotto/biome-no-restricted-properties.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexcraviotto/biome-no-restricted-properties/issues"
+  },
+  "homepage": "https://github.com/alexcraviotto/biome-no-restricted-properties#readme"
+}

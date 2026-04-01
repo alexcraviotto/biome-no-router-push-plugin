@@ -1,0 +1,27 @@
+{
+  "name": "biome-no-restricted-properties",
+  "version": "1.0.0",
+  "description": "This pattern provides the equivalent of the `no-restricted-properties` rule in ESLint.",
+  "main": "index.js",
+  "directories": {
+    "example": "example"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexcraviotto/biome-no-restricted-properties.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alexcraviotto/biome-no-restricted-properties/issues"
+  },
+  "homepage": "https://github.com/alexcraviotto/biome-no-restricted-properties#readme",
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10"
+  }
+}

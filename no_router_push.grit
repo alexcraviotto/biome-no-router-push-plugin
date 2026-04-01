@@ -1,0 +1,9 @@
+language js
+
+`$obj.push` where {
+    $obj <: `router`,
+    register_diagnostic(
+        span = $obj,
+        message = "Use navigation.push() instead of router.push()"
+    )
+}
