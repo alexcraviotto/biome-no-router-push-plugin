@@ -8,6 +8,7 @@
   ],
   "keywords": [
     "biome",
+    "biome-plugin",
     "gritql",
     "lint",
     "react-native",
